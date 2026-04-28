@@ -1,0 +1,37 @@
+# Large data folders — too big for GitHub
+data/mri_dataset/
+data/ultrasound/images/
+data/ultrasound/cropped/
+output/slices/
+output/translated_us_slices/
+output/reconstructions*/
+output/test_reconstructions*/
+cache/
+
+# Model checkpoints — too big
+checkpoints/
+
+# Logs (optional — remove these lines if you want logs tracked)
+logs/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.env
+fibroid_env/
+
+# System
+.DS_Store
+*.swp
+
+# Large file types just in case
+*.nii.gz
+*.nii
+*.dcm
+*.pth
+*.pt
+*.pkl
+output/
+UMD.zip
+data/ultrasound/
